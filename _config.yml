@@ -21,7 +21,7 @@
 title: Rootstock Northwest
 email: info@rootstocknw.org
 
-description: A Seattle-based non-profit focusing on feeding people while supporting local producers.
+description: A Seattle-based non-profit focusing on feeding people while supporting local farmers.
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://rootstocknw.org" # the base hostname & protocol for your site, e.g. http://example.com
@@ -65,6 +65,13 @@ footer:
 logo: "img/rootstock-icon.png"
 
 include: ["_pages"]
+
+exclude:
+  - "*.csv"
+  - "**/*.csv"
+  - "*~"
+  - "**/*~"
+  - Makefile
 
 defaults:
   # _posts

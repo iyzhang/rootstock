@@ -1,9 +1,17 @@
 ---
 layout: single
 permalink: /people/
+title: Our people
+description: Meet the board members working to strengthen food access and local farming at Rootstock Northwest.
+classes: rs-people
 ---
 
-# Board Members
+<p class="rs-eyebrow">Local roots. Shared purpose.</p>
+
+Our board brings together experience in local food systems, small business,
+and community building, with a shared commitment to nourishing our neighbors.
+
+## Board members
 
 ![Photo of Amber Whittenberg](/img/amber.jpg){: .w-50 .align-center .rounded-circle}
 

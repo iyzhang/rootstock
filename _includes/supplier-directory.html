@@ -1,0 +1,15 @@
+<details id="supplier-directory" class="rs-supplier-directory">
+  <summary>View all suppliers we've worked with in {{ site.data.suppliers.year }}</summary>
+  <div class="rs-supplier-groups">
+    {% for group in site.data.suppliers.groups %}
+      <section aria-labelledby="supplier-group-{{ forloop.index }}">
+        <h3 id="supplier-group-{{ forloop.index }}">{{ group.title | escape }}</h3>
+        <ul class="rs-supplier-list">
+          {% for name in group.names %}
+            <li>{{ name | escape }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+</details>
