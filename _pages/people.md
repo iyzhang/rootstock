@@ -67,6 +67,8 @@ food ecosystem.
 
 ### Irene Zhang, Secretary
 
-Irene Zhang is a Principal Researcher at Microsoft Research. She has no
-previous experience with non-profits but does have a passion for
-feeding people.
+Irene Zhang is a Principal Researcher at Microsoft Research. She has
+no previous experience with non-profits but does have a passion for
+feeding people. Irene signed up for Local Yokels many years ago and is
+excited to share the same food that she feeds her family with those in
+need.

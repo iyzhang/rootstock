@@ -52,10 +52,11 @@ A frequent Rootstock supplier, [Olsen Farms](https://www.olsenfarms.com/about-us
 is a small family farm near Colville in northeastern Washington. They grow
 more than 20 varieties of potatoes and raise farm animals for meat.
 
-The owner of Olsen Farms often makes deliveries during Rootstock board
-meetings, giving us the chance to meet our farmers and recipients in person.
-These connections keep our work grounded in the people who grow the food
-and the neighbors it nourishes.
+Brent Olsen, the owner of Olsen Farms, often makes deliveries during
+Rootstock board meetings, giving the board the chance to meet the
+farmers that feed them and the recipients.  These connections keep our
+work grounded in the people who grow the food and the neighbors it
+nourishes.
 
 Buying from farmers like Bluebird and Olsen connects our food program with the
 people growing our region's food. Your donation invests in nourishing
