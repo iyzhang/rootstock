@@ -1,30 +1,21 @@
-<!-- start custom head snippets -->
-
-<!-- insert favicons. use https://realfavicongenerator.net/ -->
-  <!-- Font Awesome -->
-  <script src="https://kit.fontawesome.com/f08ee12e29.js" crossorigin="anonymous"></script>
-  <!-- <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script> -->
-
-   <!-- Matomo -->
-    <script type="text/javascript">
-      var _paq = window._paq || [];
-      /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-      _paq.push(["setCookieDomain", "*.rootstocknw.org"]);
-      _paq.push(['trackPageView']);
-      _paq.push(['enableLinkTracking']);
-      (function() {
-          var u="//www.ambulatoryclam.net/p/";
-          _paq.push(['setTrackerUrl', u+'p.php']);
-          _paq.push(['setSiteId', '4']);
-          var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-          g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'p.js'; s.parentNode.insertBefore(g,s);
-      })();
-    </script>
-    <noscript><p><img src="//www.ambulatoryclam.net/p/p.php?idsite=4&amp;rec=1" style="border:0;" alt="" /></p></noscript>
-    <!-- End Matomo Code -->
-<link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+<link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/rootstock.css' | relative_url }}">
 <link rel="icon" href="{{ '/img/favicon.ico' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/img/apple-touch-icon.png' | relative_url }}">
 
-<!-- end custom head snippets -->
+<script src="https://kit.fontawesome.com/f08ee12e29.js" crossorigin="anonymous" defer></script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq || [];
+  _paq.push(["setCookieDomain", "*.rootstocknw.org"]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//www.ambulatoryclam.net/p/";
+    _paq.push(['setTrackerUrl', u+'p.php']);
+    _paq.push(['setSiteId', '4']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'p.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>

@@ -10,6 +10,7 @@
   </head>
 
   <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}" dir="{% if site.rtl %}rtl{% else %}ltr{% endif %}">
+    <noscript><img src="//www.ambulatoryclam.net/p/p.php?idsite=4&amp;rec=1" width="1" height="1" style="position:absolute;" alt=""></noscript>
     {% include_cached skip-links.html %}
     {% include_cached masthead.html %}
 
